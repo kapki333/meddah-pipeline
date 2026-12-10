@@ -127,3 +127,7 @@ python pipeline/kopya_bul.py <episode-dir>            # find duplicate images
 python pipeline/sfx.py                                # build the SFX library
 python pipeline/uret.py bolumler/<episode>            # full episode (needs media)
 ```
+
+## License
+
+[MIT](LICENSE)
