@@ -1,0 +1,20 @@
+# secrets
+.env
+*.env
+!.env.example
+*oauth*.json
+
+# media and generated output
+bolumler/
+**/cikti/
+**/gecici/
+*.mp4
+*.wav
+*.mp3
+kayitlar/
+
+# personal interview notes (kept local)
+docs/study-guide-tr.md
+
+__pycache__/
+*.pyc

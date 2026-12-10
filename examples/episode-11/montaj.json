@@ -1,0 +1,375 @@
+{
+  "basliklar": [
+    {
+      "sahne": "S39",
+      "yazi": "Gemiler Karadan",
+      "boyut": 300,
+      "renk": "#B08A1E"
+    }
+  ],
+  "hareket": {
+    "S01": "yakinlas",
+    "S04": "yakinlas",
+    "S06": "yakinlas",
+    "S13": "saga_kay",
+    "S19": "yakinlas",
+    "S28": "yukari_yakinlas",
+    "S30": "sola_kay",
+    "S31A": "uzaklas",
+    "S38": "uzaklas",
+    "S39": "yakinlas"
+  },
+  "derinlik_varsayilan": 0.6,
+  "derinlik": {
+    "S03": 0.15,
+    "S09": 0.15,
+    "S09A": 0.15,
+    "S15": 0.15,
+    "S16": 0.15,
+    "S17": 0.15,
+    "S18": 0.15,
+    "S20": 0.15,
+    "S25A": 0.15,
+    "S29A": 0.15,
+    "S34": 0.15,
+    "S38": 0.15,
+    "S39": 0.15,
+    "S40": 0.15
+  },
+  "efekt": {
+    "S01": [
+      "sis"
+    ],
+    "S03": [
+      "isik_titreme"
+    ],
+    "S09A": [
+      "isik_titreme"
+    ],
+    "S14": [
+      "ates_isigi"
+    ],
+    "S14A": [
+      "isik_titreme"
+    ],
+    "S15": [
+      "isik_titreme"
+    ],
+    "S16": [
+      "isik_titreme"
+    ],
+    "S17": [
+      "isik_titreme"
+    ],
+    "S18": [
+      "isik_titreme"
+    ],
+    "S19": [
+      "isik_titreme"
+    ],
+    "S20": [
+      "isik_titreme"
+    ],
+    "S21": [
+      "isik_titreme"
+    ],
+    "S25": [
+      "duman"
+    ],
+    "S25A": [
+      "isik_titreme"
+    ],
+    "S26": [
+      "ates_isigi"
+    ],
+    "S27": [
+      "kivilcim",
+      "ates_isigi"
+    ],
+    "S28": [
+      "ates_isigi"
+    ],
+    "S29": [
+      "kivilcim",
+      "ates_isigi"
+    ],
+    "S29A": [
+      "ates_isigi"
+    ],
+    "S30": [
+      "kivilcim"
+    ],
+    "S31A": [
+      "sis"
+    ],
+    "S35": [
+      "sis"
+    ],
+    "S36": [
+      "duman",
+      "kivilcim"
+    ],
+    "S36A": [
+      "isik_titreme"
+    ],
+    "S40": [
+      "isik_titreme"
+    ]
+  },
+  "grafik": {
+    "S32": "halic_harita_resimli"
+  },
+  "konusan_adlari": {
+    "Fatih": "Sultan II. Mehmed",
+    "Baltaoğlu": "Baltaoğlu Süleyman Bey",
+    "Zağanos Paşa": "Zağanos Paşa",
+    "Giustiniani": "Giovanni Giustiniani"
+  },
+  "sfx": {
+    "S01": [
+      "dalga~0.4"
+    ],
+    "S02": [
+      "kalabalik~0.3"
+    ],
+    "S03": [
+      "degnek@0.4"
+    ],
+    "S05": [
+      "dalga~0.4",
+      "zincir@1.0:0.6"
+    ],
+    "S06": [
+      "zincir@0.5:0.5"
+    ],
+    "S08": [
+      "dalga~0.4"
+    ],
+    "S09": [
+      "dalga~0.4",
+      "ruzgar~0.3"
+    ],
+    "S10": [
+      "dalga~0.4",
+      "kalabalik~0.3"
+    ],
+    "S11": [
+      "ruzgar~0.5",
+      "dalga~0.4"
+    ],
+    "S12": [
+      "dalga~0.6",
+      "kalabalik~0.3"
+    ],
+    "S13": [
+      "dalga~0.6"
+    ],
+    "S14": [
+      "kalabalik~0.4"
+    ],
+    "S14A": [
+      "can@0.5:0.6"
+    ],
+    "S22": [
+      "kazma*1.1:0.5"
+    ],
+    "S23": [
+      "kazma*1.6:0.3"
+    ],
+    "S25": [
+      "top@0.6",
+      "top@3.5:0.7"
+    ],
+    "S26": [
+      "dalga~0.3",
+      "kapi@1.0:0.5"
+    ],
+    "S27": [
+      "kapi*2.5:0.4",
+      "kalabalik~0.3"
+    ],
+    "S28": [
+      "ruzgar~0.4"
+    ],
+    "S29": [
+      "mehter~0.6"
+    ],
+    "S30": [
+      "mehter~0.3",
+      "kapi*3:0.3"
+    ],
+    "S31": [
+      "dalga~0.6"
+    ],
+    "S31A": [
+      "dalga~0.3"
+    ],
+    "S33": [
+      "kalabalik~0.3"
+    ],
+    "S35": [
+      "dalga~0.3"
+    ],
+    "S36": [
+      "top@0.5"
+    ],
+    "S37": [
+      "kalabalik~0.3",
+      "dalga~0.3"
+    ],
+    "S38": [
+      "ruzgar~0.3"
+    ],
+    "S40": [
+      "degnek@0.6"
+    ]
+  },
+  "shorts": [
+    {
+      "ad": "atini-denize-surdu",
+      "baslik": "Sultan neden atını denize sürdü?",
+      "sahneler": [
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "hook": {
+        "yazi": "Öfkeden atını DENİZE sürdü",
+        "cumle": "Kayıtlara göre savaşı sahilden"
+      },
+      "kapak": {
+        "yazi": "ÖFKEDEN|*ATINI DENİZE|SÜRDÜ",
+        "sahne": "S13"
+      }
+    },
+    {
+      "ad": "karada-kurek",
+      "baslik": "Gemiler karada nasıl yürüdü?",
+      "sahneler": [
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "hook": {
+        "yazi": "Karada KÜREK çektiler",
+        "cumle": "Anlatılanlara göre gemiler tepeye"
+      },
+      "kapak": {
+        "yazi": "KARADA|*KÜREK|ÇEKTİLER",
+        "sahne": "S28"
+      }
+    },
+    {
+      "ad": "tek-gecede",
+      "baslik": "Zincir yerindeydi ama...",
+      "sahneler": [
+        "S30",
+        "S31",
+        "S31A",
+        "S32",
+        "S33"
+      ],
+      "hook": {
+        "yazi": "70'ten fazla gemi, TEK gecede",
+        "cumle": "Hepsi tek bir gecede"
+      },
+      "kapak": {
+        "yazi": "YETMİŞ GEMİ|*TEK GECEDE",
+        "sahne": "S30"
+      }
+    }
+  ],
+  "siradaki": "Kosova 1389: Sultanın Son Gecesi",
+  "thumbnail": {
+    "sahne": "S28",
+    "baslik": "GEMİLER|*KARADAN MI|*YÜRÜDÜ?",
+    "alt": "22 NİSAN 1453",
+    "odak": 0.45,
+    "etiket": "Bölüm 2",
+    "stil": "defter"
+  },
+  "efekt_seviye": 0.25,
+  "muzik_seviye": 0.15,
+  "muzik": "../12-son-gece/muzik.mp3",
+  "kesitler": [
+    {
+      "ad": "halic-zinciri",
+      "baslik": "Haliç'i kapatan dev zincir",
+      "sahneler": [
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "hook": "Her halkası bir kol kalınlığında",
+      "yt_baslik": "Haliç'i kapatan dev zincir ⛓️ #Shorts",
+      "kapak": {
+        "yazi": "HALİÇ'İ|*KAPATAN|ZİNCİR",
+        "sahne": "S05"
+      }
+    },
+    {
+      "ad": "baltaoglu",
+      "baslik": "Dört gemiyi durduramayan kaptan",
+      "sahneler": [
+        "S15",
+        "S16"
+      ],
+      "hook": "Söyle Baltaoğlu, bu nasıl oldu?",
+      "yt_baslik": "Dört gemiyi durduramayan kaptan ⚓ #Shorts",
+      "kapak": {
+        "yazi": "DÖRT GEMİYİ|*DURDURAMADI",
+        "sahne": "S15"
+      }
+    },
+    {
+      "ad": "karada-yurur-mu",
+      "baslik": "\"Gemiler karada yürür mü?\"",
+      "sahneler": [
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "hook": "Akıl almaz plan",
+      "yt_baslik": "\"Sultanım, gemiler karada yürür mü?\" 🚢 #Shorts",
+      "kapak": {
+        "yazi": "GEMİLER|*KARADA|YÜRÜR MÜ?",
+        "sahne": "S19"
+      }
+    },
+    {
+      "ad": "gizli-hazirlik",
+      "baslik": "Düşmanın burnunun dibinde",
+      "sahneler": [
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S25A"
+      ],
+      "hook": "Kimse tepelere bakmıyordu",
+      "yt_baslik": "Düşmanın burnunun dibinde gizli hazırlık 🤫 #Shorts",
+      "kapak": {
+        "yazi": "DÜŞMANIN|*BURNUNUN|DİBİNDE",
+        "sahne": "S22"
+      }
+    },
+    {
+      "ad": "venedik-baskini",
+      "baslik": "Venediklilerin gece baskını",
+      "sahneler": [
+        "S35",
+        "S36",
+        "S36A"
+      ],
+      "hook": "Gemileri yakmaya geldiler",
+      "yt_baslik": "Venediklilerin gece baskını 🔥 #Shorts",
+      "kapak": {
+        "yazi": "VENEDİK'İN|*GECE BASKINI",
+        "sahne": "S35"
+      }
+    }
+  ]
+}

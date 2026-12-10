@@ -1,0 +1,46 @@
+name: Tellal
+
+on:
+  workflow_dispatch:
+    inputs:
+      komut:
+        description: "tellal.py komutu (varsayılan calis; teşhis: dene <medya.mp4>)"
+        default: "calis"
+  # 29 Eki: kullanıcı "aç" dedi. Saatlik; :33 → 12:30 ve 20:30 slotları birkaç dakika sonra çıkar (cron UTC, dakika aynı)
+  schedule:
+    - cron: "33 * * * *"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tellal
+
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # 30 Eki: sırada bekleyen çalıştırma tetiklendiği anın eski kuyruğunu almasın (çift paylaşım riski)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Tellal çalışıyor
+        run: python tellal.py $KOMUT
+        env:
+          KOMUT: ${{ inputs.komut || 'calis' }}
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Durumu kaydet
+        run: |
+          git config user.name "Tellal Zeyno"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add durum
+          git diff --cached --quiet && exit 0
+          git commit -m "Tellal: durum güncellendi"
+          git pull --rebase
+          git push
